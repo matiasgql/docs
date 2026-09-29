@@ -2,6 +2,17 @@
 title: "Configuración"
 ---
 
+<Note>
+  Para que tus ajustes se carguen automáticamente al iniciar, añade los CVars a `DefaultEngine.ini` dentro de la sección `[SystemSettings]`, usando el formato `nombre=valor`:
+
+  ```ini
+  [SystemSettings]
+  r.AO.Enabled=1
+  ```
+
+  El formato de consola (`r.AO.Enabled 1`) no es válido en el archivo `.ini`.
+</Note>
+
 export const Compare = ({ before, after, beforeLabel = "Antes", afterLabel = "Después", height = "420px" }) => {
   const wrapRef = useRef(null);
   const [pos, setPos] = useState(50);

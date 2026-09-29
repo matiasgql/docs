@@ -2,6 +2,17 @@
 title: "Settings"
 ---
 
+<Note>
+  To make your settings load automatically at startup, add the CVars to `DefaultEngine.ini` under the `[SystemSettings]` section, using the `name=value` format:
+
+  ```ini
+  [SystemSettings]
+  r.AO.Enabled=1
+  ```
+
+  The console format (`r.AO.Enabled 1`) won't work in the `.ini` file.
+</Note>
+
 export const Compare = ({ before, after, beforeLabel = "Before", afterLabel = "After", height = "420px" }) => {
   const wrapRef = useRef(null);
   const [pos, setPos] = useState(50);
