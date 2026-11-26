@@ -19,19 +19,10 @@ Before you begin, you must have:
   <Step title="Verify it's working">
     Set the composite mode to `0` and enable Debug Mode to see the raw AO buffer in the viewport:
 
-    <CodeGroup>
-
-    ```text HBAO+
-    r.HBAOPlus.Mode 0
-    r.HBAOPlus.DebugMode 1
+    ```text
+    r.AO.Mode 0
+    r.AO.DebugMode 1
     ```
-
-    ```text GT-VBAO
-    r.GTVBAO.Mode 0
-    r.GTVBAO.DebugMode 1
-    ```
-
-    </CodeGroup>
 
     You can run these commads using the console (press ~ in the viewport) or via the Cmd input in the Output Log.
 
@@ -40,19 +31,10 @@ Before you begin, you must have:
   <Step title="Switch to production mode">
     Once everything looks correct, switch to Mode `1` for the best integration with Unreal's native pipeline:
 
-    <CodeGroup>
-
-    ```text HBAO+
-    r.HBAOPlus.Mode 1
-    r.HBAOPlus.DebugMode 0
+    ```text
+    r.AO.Mode 1
+    r.AO.DebugMode 0
     ```
-
-    ```text GT-VBAO
-    r.GTVBAO.Mode 1
-    r.GTVBAO.DebugMode 0
-    ```
-
-    </CodeGroup>
   </Step>
 </Steps>
 

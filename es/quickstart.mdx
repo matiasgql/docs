@@ -19,19 +19,10 @@ Antes de comenzar, debes tener:
   <Step title="Verificar que funciona">
     Establece el modo de composición en `0` y habilita el Modo Depuración para ver el búfer AO sin procesar en la ventana:
 
-    <CodeGroup>
-
-    ```text HBAO+
-    r.HBAOPlus.Mode 0
-    r.HBAOPlus.DebugMode 1
+    ```text
+    r.AO.Mode 0
+    r.AO.DebugMode 1
     ```
-
-    ```text GT-VBAO
-    r.GTVBAO.Mode 0
-    r.GTVBAO.DebugMode 1
-    ```
-
-    </CodeGroup>
 
     Puedes ejecutar estos comandos usando la consola (presiona ~ en la ventana) o mediante la entrada de Cmd en el Registro de salida.
 
@@ -40,19 +31,10 @@ Antes de comenzar, debes tener:
   <Step title="Cambiar al modo de producción">
     Una vez que todo se vea correcto, cambia al Modo `1` para la mejor integración con la canalización nativa de Unreal:
 
-    <CodeGroup>
-
-    ```text HBAO+
-    r.HBAOPlus.Mode 1
-    r.HBAOPlus.DebugMode 0
+    ```text
+    r.AO.Mode 1
+    r.AO.DebugMode 0
     ```
-
-    ```text GT-VBAO
-    r.GTVBAO.Mode 1
-    r.GTVBAO.DebugMode 0
-    ```
-
-    </CodeGroup>
   </Step>
 </Steps>
 
